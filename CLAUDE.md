@@ -33,7 +33,7 @@ Defined in `_config.yml`, each collection is a directory of Markdown files with 
 - `_publications/` — additional papers; shown only under "Additional Publications" on `papers.html`.
 - `_talks/`, `_upcoming_talks/` — talks, rendered by `talks.html`.
 - `_news/` — home-page news feed (`collection: events`); supports an optional `eventurl` to make the headline a link.
-- `_awards/`, `_outreach/`, `_teaching/` — additional content sections.
+- `_awards/`, `_outreach/`, `_teaching/`, `_service/` — CV-only data. These are *not* registered in `_config.yml` and no template reads them; they exist solely so the `cv/scripts/` generators have structured input.
 
 When a preprint is published, move its file from `_preprints/` to `_selected_publications/` (or `_publications/`) and add `venue:` and `paperurl:` to the front matter. Publication entries support these front-matter keys: `title`, `authors`, `date` (`'Mon YYYY'`), `venue`, `venueurl`, `paperurl`, `arxiv`, `codeurl`, `pubicon`, `citation`.
 
@@ -53,7 +53,9 @@ The site uses the `minima` theme, overridden in two places: `_sass/minima.scss` 
 
 ### The CV shares the website's data
 
-The scripts in `cv/scripts/` (`publications.py`, `talks.py`, `honors.py`, `teaching.py`, `extracurricular.py`) read the same collection Markdown files (e.g. `../../_selected_publications`, `../../_publications`) and emit LaTeX into `cv/cv/*_py.tex`. As a result, updating a publication's front matter and rerunning `get_cv.sh` keeps the website and the CV PDF in sync. Hand-edited LaTeX (e.g. `cv/cv/education.tex`, header fields in `cv/cv.tex`) is not generated from collections and must be edited directly.
+The scripts in `cv/scripts/` (`publications.py`, `talks.py`, `honors.py`, `teaching.py`, `service.py`, `extracurricular.py`) read the same collection Markdown files (e.g. `../../_selected_publications`, `../../_publications`) and emit LaTeX into `cv/cv/*_py.tex`. As a result, updating a publication's front matter and rerunning `get_cv.sh` keeps the website and the CV PDF in sync. Hand-edited LaTeX (e.g. `cv/cv/education.tex`, header fields in `cv/cv.tex`) is not generated from collections and must be edited directly.
+
+`service.py` builds the `Professional Service` section from two sources: `_service/` holds one file per program-committee invitation (`venue`, `role`, `year`, optional `track`), and entries sharing a venue/role/track are grouped onto one line so a venue that invites you back renders as `2026, 2025`. The flat referee-venue list under "Journal and Conference Reviewing" comes from `_data/reviewing.yml`, in file order.
 
 ## Notes
 

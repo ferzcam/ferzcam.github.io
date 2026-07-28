@@ -70,21 +70,8 @@ for section in sections:
     string += process_subsection(section_dir)
 
 
-string += """
+# Peer review and program committee service moved to service.py
+# (\cvsection{Professional Service}).
 
-\\cvsubsection{Peer Review}
-
-\\begin{small} \color{black}
-Bioinformatics \\\\
-Journal of Biomedical Semantics \\\\
-PLOS ONE \\\\
-International Conference on Neural-Symbolic Learning and Reasoning \\\\
-European Conference on Artificial Intelligence \\\\
-AAAI Fall Symposium Series \\\\
-Neurosymbolic Artificial Intelligence \\\\
-\\end{small}
-
-"""
-    
 with open(out_file, 'w') as f:
     f.write(string)
