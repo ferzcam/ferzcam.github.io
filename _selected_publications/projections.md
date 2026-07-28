@@ -1,5 +1,6 @@
 ---
 title: "From axioms over graphs to vectors, and back again: evaluating the properties of graph-based ontology embeddings"
+tldr: 'Shows how the choice of graph projection, which axioms it captures and whether it is invertible, determines downstream ontology embedding performance.'
 collection: publications
 permalink: /publication/projections
 authors: 'Fernando Zhapa-Camacho, Robert Hoehndorf'

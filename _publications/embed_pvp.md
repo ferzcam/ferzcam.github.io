@@ -1,5 +1,6 @@
 ---
 title: "Prioritizing genomic variants through neuro-symbolic, knowledge-enhanced learning"
+tldr: 'Prioritises genomic variants in rare-disease diagnosis by combining molecular features with ontology-based knowledge of phenotype consequences.'
 collection: publications
 permalink: /publication/embedpvp
 authors: 'Azza Althagafi, Fernando Zhapa-Camacho, Robert Hoehndorf'

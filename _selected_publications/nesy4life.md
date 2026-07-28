@@ -1,5 +1,6 @@
 ---
 title: "Neuro-Symbolic AI in Life Sciences"
+tldr: 'Book chapter surveying how neuro-symbolic methods meet the demands of life-science knowledge, from ontologies and annotation models to scale, and what remains open.'
 collection: publications
 permalink: /publication/nesy4life
 authors: 'Robert Hoehndorf, Catia Pesquita, Fernando Zhapa-Camacho'

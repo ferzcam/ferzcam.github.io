@@ -1,5 +1,6 @@
 ---
 title: "Lattice-preserving ALC ontology embeddings"
+tldr: 'Embeds ALC ontologies by preserving the lattice structure of concept descriptions, working on the many real ontologies that contain no individuals.'
 collection: publications
 permalink: /publication/cate
 authors: 'Fernando Zhapa-Camacho, Robert Hoehndorf'

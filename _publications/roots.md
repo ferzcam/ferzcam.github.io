@@ -1,5 +1,6 @@
 ---
 title: "Successive Adaptive Linear Neural Modeling for Equidistant Real Roots Finding"
+tldr: 'Finds equidistant real roots with a self-organising map that localises each root, followed by Adaline regression within each region.'
 collection: publications
 permalink: /publication/roots
 authors: 'Joseph R. González, Fernando Zhapa-Camacho, Oscar V. Guarnizo, Francisco Ortega-Zamorano'

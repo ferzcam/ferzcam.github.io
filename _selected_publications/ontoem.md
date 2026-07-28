@@ -1,5 +1,6 @@
 ---
 title: "Ontology Embedding: A Survey of Methods, Applications and Resources"
+tldr: 'A systematic survey of ontology embedding: formal definitions, families of methods, applications and available resources.'
 collection: publications
 permalink: /publication/ontoem
 authors: 'Jiaoyan Chen, Olga Mashkova, Fernando Zhapa-Camacho, Robert Hoehndorf, Yuan He, Ian Horrocks'

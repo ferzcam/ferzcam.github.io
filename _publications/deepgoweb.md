@@ -1,5 +1,6 @@
 ---
 title: "DeepGOWeb: fast and accurate protein function prediction on the (Semantic) Web"
+tldr: 'Serves the DeepGOPlus protein function predictor over a website, an API and SPARQL, keeping predictions consistent with the Gene Ontology.'
 collection: publications
 permalink: /publication/deepgoweb
 authors: 'Maxat Kulmanov, Fernando Zhapa-Camacho, Robert Hoehndorf'

@@ -1,5 +1,6 @@
 ---
 title: "LLM Agent Based Protein Function Prediction"
+tldr: 'An LLM agent that refines protein function predictions by cross-referencing literature, metadata and ontologies, documenting the evidence behind each update.'
 collection: publications
 permalink: /publication/go-agent
 authors: 'Fernando Zhapa-Camacho, Olga Mashkova, Robert Hoehndorf, Maxat Kulmanov'

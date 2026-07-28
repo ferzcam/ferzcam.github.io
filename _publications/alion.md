@@ -1,5 +1,6 @@
 ---
 title: "A-LIOn - Alignment Learning through Inconsistency negatives of the aligned Ontologies"
+tldr: 'Learns ontology alignments by combining lexical and semantic signals, using OWL EL reasoning to generate logically inconsistent negatives.'
 collection: publications
 permalink: /publication/alion
 authors: 'Sarah M. Alghamdi, Fernando Zhapa-Camacho, Robert Hoehndorf'

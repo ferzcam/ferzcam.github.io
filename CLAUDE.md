@@ -39,13 +39,17 @@ When a preprint is published, move its file from `_preprints/` to `_selected_pub
 
 **Every paper entry (preprint or publication) must include a BibTeX entry.** Add the entry as an extensionless file in `_includes/bibtex/` named to match the paper's slug, and set `citation: '<slug>'` in the front matter. This citation powers the per-entry "BibTeX" button (a collapsible box with a copy-to-clipboard control); keep BibTeX free of `{{`/`{%` since `{% include %}` runs it through Liquid.
 
+Each entry also supports `tldr:` — a single plain-language sentence rendered under the author list, so a reader can grasp the paper without opening anything. Entries without it simply render no TL;DR.
+
+The Markdown body of a paper file is its abstract. It is shown through an "Abstract" button that opens a modal (`_includes/abstract-button.html`), alongside the BibTeX button; an entry with an empty body renders no button. Both modals are driven by the same `[data-dialog]` handler in `_includes/footer.html`, where the copy control is optional.
+
 The author string `Fernando Zhapa-Camacho` is bolded automatically by the templates (and CV scripts) — keep the name spelled exactly that way in `authors`.
 
 ### Pages and templates
 
 `index.html` (home), `papers.html`, and `talks.html` are the top-level pages; navigation is driven by `header_pages` in `_config.yml` (plus the `cv_download` link, injected directly in `_includes/header.html`). Shared markup is in `_includes/` and the single layout in `_layouts/default.html`.
 
-The publication-item markup (the `.pub-item` / `.container-spread` block that renders title, venue badge, authors, and links) is **copy-pasted** between `index.html` (Selected Publications + Preprints) and `papers.html` (all three sections). There is no shared include for it, so layout changes to a publication entry must be mirrored across both files.
+The publication-item markup lives in `_includes/pub-item.html` and is used by `index.html` (Selected Publications + Preprints) and `papers.html` (all three sections), so a layout change to a publication entry only needs making once. It renders the venue as the badge when `venue:` is set and "Preprint" otherwise, which is why the same include covers all three collections.
 
 ### Styling
 

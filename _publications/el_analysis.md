@@ -1,5 +1,6 @@
 ---
 title: "Enhancing Geometric Ontology Embeddings for EL++ with Negative Sampling and Deductive Closure Filtering"
+tldr: 'Improves geometric EL++ embeddings by filtering negatives against the deductive closure instead of treating every unasserted statement as false.'
 collection: publications
 permalink: /publication/el_analysis
 authors: 'Olga Mashkova, Fernando Zhapa-Camacho, Robert Hoehndorf'

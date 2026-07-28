@@ -1,5 +1,6 @@
 ---
 title: "mOWL: Python library for machine learning with biomedical ontologies"
+tldr: 'A Python library packaging ontology embedding methods into reusable primitives for machine learning with biomedical ontologies.'
 collection: publications
 permalink: /publication/mowl
 authors: 'Fernando Zhapa-Camacho, Maxat Kulmanov, Robert Hoehndorf'

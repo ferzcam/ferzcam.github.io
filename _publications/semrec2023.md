@@ -1,5 +1,6 @@
 ---
 title: "Evaluating Different Methods for Semantic Reasoning Over Ontologies"
+tldr: 'Uses category-theoretical semantics to build ontology-to-graph projections that capture more axioms and retain more semantic information.'
 collection: publications
 permalink: /publication/semrec2023
 authors: 'Fernando Zhapa-Camacho, Robert Hoehndorf'

@@ -1,5 +1,6 @@
 ---
 title: "INDIGENA: inductive prediction of disease-gene associations using phenotype ontologies"
+tldr: 'Ranks candidate disease genes from a set of phenotypes, and unlike earlier embedding methods generalises to diseases unseen at training time.'
 collection: publications
 permalink: /publication/indigena
 authors: 'Fernando Zhapa-Camacho, Robert Hoehndorf'

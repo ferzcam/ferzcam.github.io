@@ -1,0 +1,21 @@
+{%- comment -%}
+Renders an "Abstract" button and its modal for one publication entry. The text
+is the Markdown body of the collection file, so entries whose body is empty
+render nothing at all.
+
+Parameters:
+  post -- the collection document to render.
+{%- endcomment -%}
+{%- assign abstract = include.post.content | strip -%}
+{%- if abstract != '' and include.post.citation -%}
+<button class="abstract-btn" type="button" data-dialog="abs-{{ include.post.citation }}">Abstract</button>
+<dialog id="abs-{{ include.post.citation }}" class="abstract-dialog" aria-label="Abstract">
+  <div class="abstract-dialog__bar">
+    <button class="abstract-close" type="button" aria-label="Close">&times;</button>
+  </div>
+  <div class="abstract-body">
+    <h3 class="abstract-title">{{ include.post.title }}</h3>
+    {{ abstract }}
+  </div>
+</dialog>
+{%- endif -%}

@@ -1,5 +1,6 @@
 ---
 title: "Fully Geometric Multi-Hop Reasoning on Knowledge Graphs with Transitive Relations"
+tldr: 'Multi-hop reasoning where logical operations are genuine geometric transformations rather than learned neural components, with a loss that preserves transitivity.'
 collection: publications
 permalink: /publication/geometre
 authors:  Fernando Zhapa-Camacho, Robert Hoehndorf

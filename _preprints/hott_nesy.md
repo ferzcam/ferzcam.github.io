@@ -1,5 +1,6 @@
 ---
 title: "A homotopy-type-theoretic generalization of neurosymbolic inference"
+tldr: 'Rebuilds neurosymbolic inference on types rather than sets, so symmetries between logical structures are preserved, giving a closed-form correction for reasoning shortcuts.'
 collection: publications
 permalink: /publication/hott_nesy
 authors: 'Fernando Zhapa-Camacho, Robert Hoehndorf'

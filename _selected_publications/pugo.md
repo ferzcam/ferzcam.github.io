@@ -1,5 +1,6 @@
 ---
 title: "Predicting protein functions using positive-unlabeled ranking with ontology-based priors"
+tldr: 'Casts protein function prediction as positive-unlabeled ranking with class priors from the Gene Ontology hierarchy, avoiding the false-negative problem.'
 collection: publications
 permalink: /publication/pugo
 authors: 'Fernando Zhapa-Camacho, Zhenwei Tang, Maxat Kulmanov, Robert Hoehndorf'

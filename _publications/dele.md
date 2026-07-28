@@ -1,5 +1,6 @@
 ---
 title: 'DELE: Deductive EL++ Embeddings for Knowledge Base Completion'
+tldr: 'EL++ embeddings that use the deductive closure to separate provably false statements from merely unprovable ones when sampling negatives.'
 collection: publications
 permalink: /publication/dele
 authors: 'Olga Mashkova , Fernando Zhapa-Camacho, Robert Hoehndorf'

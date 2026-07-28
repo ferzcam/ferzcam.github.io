@@ -21,7 +21,12 @@ include covers _preprints, _selected_publications and _publications.
 
       <p><i class="pub-authors">{{ include.post.authors | replace: "Fernando Zhapa-Camacho", "<strong>Fernando Zhapa-Camacho</strong>" | markdownify }}</i></p>
 
+      {% if include.post.tldr %}
+      <p class="pub-tldr">{{ include.post.tldr }}</p>
+      {% endif %}
+
       <div class="container">
+        {% include abstract-button.html post=include.post %}
         {% include bibtex-button.html citation=include.post.citation %}
         {% if include.post.paperurl %}
         <a href="{{ include.post.paperurl }}" target="_blank" class="button two">Paper</a>
