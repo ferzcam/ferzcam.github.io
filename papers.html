@@ -8,107 +8,18 @@ permalink: /publications/
 <h2 class="post-title">Preprints</h2>
 <br>
 {% for post in site.preprints reversed %}
-
-<div class="pub-item">
-  <p class="pub-title">{{ post.title }}</p>
-  <div class="container-spread">
-    <div>
-    <p class="button one">Preprint</p>
-    <p><i class="pub-authors">{{ post.authors | replace: "Fernando Zhapa-Camacho", "<strong>Fernando Zhapa-Camacho</strong>" | markdownify }}</i></p>
-    <div class="container">
-      {% include bibtex-button.html citation=post.citation %}
-      {% if post.arxiv %}
-      <a href="{{ post.arxiv }}" target="_blank" class="button two">ArXiv</a>
-      {% endif %}
-      
-      {% if post.codeurl %}
-      <a href="{{ post.codeurl }}" target="_blank" class="button two">GitHub</a>
-      {% endif %}
-    </div>
-  </div>
-
-  {% if post.pubicon %}
-    <div class="container-spread">
-    <img src="/assets/images/{{ post.pubicon }}.png" alt="icon">
-  </div>
-  {% endif %}
-  </div>
-  </div>
-  <br>
-  <br>
+{% include pub-item.html post=post %}
+<br>
+<br>
 {% endfor %}
 
 <h2 class="post-title">Selected Publications</h2>
 <br>
 
 {% for post in site.selected_publications reversed %}
-
-
-
-<div class="pub-item">
-  <p class="pub-title">{{ post.title }}</p>  
-  <div class="container-spread">
-    
-    <div>
-    {% if post.venue %}
-    {% if post.venueurl %}
-    <a href="{{ post.venueurl }}" target="_blank" class="button one">{{ post.venue }}</a>
-    {% else %}
-    <a href="{{ post.paperurl }}" target="_blank" class="button one">{{ post.venue }}</a>
-    {% endif %}
-    {% else %}
-    <p class="button one">Preprint</p>
-    {% endif %}
-    
-    <p><i class="pub-authors">{{ post.authors | replace: "Fernando Zhapa-Camacho", "<strong>Fernando Zhapa-Camacho</strong>" | markdownify }}</i></p>
-    <!-- <div class="justified"> -->
-      <!-- <p> {{ post.content }} </p> -->
-      <!-- </div> -->
-    
-    <div class="container">
-      <!-- {% if post.citation %} -->
-      <!-- <button type="button" class="collapsible button four">Bibtex Citation</button> -->
-      <!-- <div class="content"> -->
-	<!-- <pre> -->
-	  <!-- {% include bibtex/{{ post.citation }} %} -->
-    <!-- </pre> -->
-	<!-- </div> -->
-      <!-- {% endif %} -->
-      {% include bibtex-button.html citation=post.citation %}
-      {% if post.paperurl %}
-      <a href="{{ post.paperurl }}" target="_blank" class="button two">Paper</a>
-      {% elsif post.arxiv %}
-      <a href="{{ post.arxiv }}" target="_blank" class="button two">ArXiv</a>
-      {% endif %}
-      
-      {% if post.codeurl %}
-      <a href="{{ post.codeurl }}" target="_blank" class="button two">GitHub</a>
-      {% endif %}
-    </div>
-    
-  </div>
-
-
-  {% if post.pubicon %}
-    <div class="container-spread">
-    <img src="/assets/images/{{ post.pubicon }}.png" alt="icon">
-  </div>
-  {% endif %}
-</div>
-</div>
-
-
-    <!-- {% if post.citation %} -->
-  <!-- <button type="button" class="collapsible button four">Bibtex Citation</button> -->
-  <!-- <div class="content"> -->
-    <!-- <pre> -->
-      <!-- {% include bibtex/{{ post.citation }} %} -->
-    <!-- </pre> -->
-  <!-- </div> -->
-  <!-- {% endif %} -->
-  
-  <br>
-  <br>
+{% include pub-item.html post=post %}
+<br>
+<br>
 {% endfor %}
 
 <h2 class="post-title">Additional Publications</h2>
@@ -116,66 +27,8 @@ permalink: /publications/
 <br>
 
 {% for post in site.publications reversed %}
-
-
-
-<div class="pub-item">
-    
-  <div>
-    <p class="pub-title">{{ post.title }}</p>
-    {% if post.venue %}
-    {% if post.venueurl %}
-    <a href="{{ post.venueurl }}" target="_blank" class="button one">{{ post.venue }}</a>
-    {% else %}
-    <a href="{{ post.paperurl }}" target="_blank" class="button one">{{ post.venue }}</a>
-    {% endif %}
-    {% else %}
-    <p class="button one">Preprint</p>
-    {% endif %}
-    
-    <p><i class="pub-authors">{{ post.authors | replace: "Fernando Zhapa-Camacho", "<strong>Fernando Zhapa-Camacho</strong>" | markdownify }}</i></p>
-    <!-- <div class="justified"> -->
-      <!-- <p> {{ post.content }} </p> -->
-      <!-- </div> -->
-    
-    <div class="container">
-      <!-- {% if post.citation %} -->
-      <!-- <button type="button" class="collapsible button four">Bibtex Citation</button> -->
-      <!-- <div class="content"> -->
-	<!-- <pre> -->
-	  <!-- {% include bibtex/{{ post.citation }} %} -->
-    <!-- </pre> -->
-	<!-- </div> -->
-      <!-- {% endif %} -->
-      {% include bibtex-button.html citation=post.citation %}
-      {% if post.paperurl %}
-      <a href="{{ post.paperurl }}" target="_blank" class="button two">Paper</a>
-      {% elsif post.arxiv %}
-      <a href="{{ post.arxiv }}" target="_blank" class="button two">ArXiv</a>
-      {% endif %}
-      
-      {% if post.codeurl %}
-      <a href="{{ post.codeurl }}" target="_blank" class="button two">GitHub</a>
-      {% endif %}
-    </div>
-    
-  </div>
-
-
-
-</div>
-
-
-    <!-- {% if post.citation %} -->
-  <!-- <button type="button" class="collapsible button four">Bibtex Citation</button> -->
-  <!-- <div class="content"> -->
-    <!-- <pre> -->
-      <!-- {% include bibtex/{{ post.citation }} %} -->
-    <!-- </pre> -->
-  <!-- </div> -->
-  <!-- {% endif %} -->
-  
-  <br>
-  <br>
+{% include pub-item.html post=post %}
+<br>
+<br>
 {% endfor %}
 

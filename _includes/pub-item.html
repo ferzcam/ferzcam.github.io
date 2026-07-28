@@ -1,0 +1,44 @@
+{%- comment -%}
+Renders one publication entry. Used by index.html (Preprints, Selected
+Publications) and papers.html (all three sections) -- change it here and every
+section follows.
+
+Parameters:
+  post -- the collection document to render.
+
+The badge is the venue when there is one, and "Preprint" otherwise, so the same
+include covers _preprints, _selected_publications and _publications.
+{%- endcomment -%}
+<div class="pub-item">
+  <p class="pub-title">{{ include.post.title }}</p>
+  <div class="container-spread">
+    <div>
+      {% if include.post.venue %}
+      <a href="{{ include.post.venueurl | default: include.post.paperurl }}" target="_blank" class="button one">{{ include.post.venue }}</a>
+      {% else %}
+      <p class="button one">Preprint</p>
+      {% endif %}
+
+      <p><i class="pub-authors">{{ include.post.authors | replace: "Fernando Zhapa-Camacho", "<strong>Fernando Zhapa-Camacho</strong>" | markdownify }}</i></p>
+
+      <div class="container">
+        {% include bibtex-button.html citation=include.post.citation %}
+        {% if include.post.paperurl %}
+        <a href="{{ include.post.paperurl }}" target="_blank" class="button two">Paper</a>
+        {% elsif include.post.arxiv %}
+        <a href="{{ include.post.arxiv }}" target="_blank" class="button two">ArXiv</a>
+        {% endif %}
+
+        {% if include.post.codeurl %}
+        <a href="{{ include.post.codeurl }}" target="_blank" class="button two">GitHub</a>
+        {% endif %}
+      </div>
+    </div>
+
+    {% if include.post.pubicon %}
+    <div class="container-spread">
+      <img src="/assets/images/{{ include.post.pubicon }}.png" alt="icon">
+    </div>
+    {% endif %}
+  </div>
+</div>
