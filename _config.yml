@@ -20,9 +20,9 @@
 
 title: Fernando Zhapa-Camacho
 email: fernando.zhapacamacho [at] kaust.edu.sa
-description: ...
+description: Fernando Zhapa-Camacho is a postdoctoral researcher at KAUST working on neuro-symbolic AI, ontology embeddings, and representation learning for bioinformatics.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://ferzcam.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 
 twitter_username: ferzcam
 github_username: ferzcam
@@ -45,6 +45,15 @@ header_pages:
 
 # Direct download links (these will be handled in custom header code)
 cv_download: "/assets/cv.pdf"
+
+# jekyll-seo-tag reads the social preview image from page.image only -- it has no
+# site-level fallback -- so set it as a default for every page. Individual pages
+# can override it with their own `image:` in front matter.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/og-card.jpg
 
 collections:
   preprints:
