@@ -1,6 +1,6 @@
 ---
 title: "Lattice-Based ALC Ontology Embeddings With Saturation (Extended Version)"
-tldr: 'Extends the lattice-based ALC embedding with logical saturation, so the model sees inferred axioms and not only asserted ones.'
+tldr: 'Extended version of "Lattice-preserving ALC ontology embeddings", adding logical saturation so the model sees inferred axioms and not only asserted ones.'
 collection: publications
 permalink: /publication/cate_sat
 authors: 'Fernando Zhapa-Camacho, Robert Hoehndorf'
