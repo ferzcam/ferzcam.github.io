@@ -20,6 +20,7 @@
 
 title: Fernando Zhapa-Camacho
 email: fernando.zhapacamacho [at] kaust.edu.sa
+tagline: Neuro-symbolic AI and ontology embeddings
 description: Fernando Zhapa-Camacho is a postdoctoral researcher at KAUST working on neuro-symbolic AI, ontology embeddings, and representation learning for bioinformatics.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://ferzcam.github.io" # the base hostname & protocol for your site, e.g. http://example.com
@@ -38,6 +39,7 @@ plugins:
   - jekyll-feed
   - jekyll-remote-theme
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 header_pages:
   - papers.html
@@ -54,6 +56,10 @@ defaults:
       path: ""
     values:
       image: /assets/images/og-card.jpg
+  - scope:
+      path: "assets"
+    values:
+      sitemap: false
 
 collections:
   preprints:
