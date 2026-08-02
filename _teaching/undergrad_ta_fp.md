@@ -1,5 +1,5 @@
 ---
-position: "Undergraduate Teaching Asistant"
+position: "Undergraduate Teaching Assistant"
 collection: teaching
 permalink: /teaching/ta_fp
 course: Functional Programming

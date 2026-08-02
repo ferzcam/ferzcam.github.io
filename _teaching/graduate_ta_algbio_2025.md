@@ -1,5 +1,5 @@
 ---
-position: "Graduate Teaching Asistant"
+position: "Graduate Teaching Assistant"
 collection: teaching
 permalink: /teaching/ta_algbio_2025
 course: CS249 Algorithms in Bioinformatics

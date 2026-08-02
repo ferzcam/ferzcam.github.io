@@ -1,5 +1,5 @@
 ---
-position: "Graduate Teaching Asistant"
+position: "Graduate Teaching Assistant"
 collection: teaching
 permalink: /teaching/ta_ai_in_bio
 course: CS321 Application of AI in Bioinformatics

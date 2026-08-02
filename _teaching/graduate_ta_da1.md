@@ -1,5 +1,5 @@
 ---
-position: "Graduate Teaching Asistant"
+position: "Graduate Teaching Assistant"
 collection: teaching
 permalink: /teaching/ta_da1
 course: CS220 Data Analytics
