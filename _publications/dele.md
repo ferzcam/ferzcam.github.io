@@ -3,8 +3,11 @@ title: 'DELE: Deductive EL++ Embeddings for Knowledge Base Completion'
 tldr: 'Extended version of "Enhancing Geometric Ontology Embeddings for EL++ with Negative Sampling and Deductive Closure Filtering", using the deductive closure to separate provably false statements from merely unprovable ones.'
 collection: publications
 permalink: /publication/dele
-authors: 'Olga Mashkova , Fernando Zhapa-Camacho, Robert Hoehndorf'
-date: 'November 2024'
+authors: 'Olga Mashkova, Fernando Zhapa-Camacho, Robert Hoehndorf'
+date: 'Jan 2026'
+venue: 'Neurosymbolic Artificial Intelligence'
+venueurl: 'https://doi.org/10.1177/29498732261420011'
+paperurl: 'https://doi.org/10.1177/29498732261420011'
 arxiv: https://arxiv.org/abs/2411.01574
 codeurl: 'https://github.com/bio-ontology-research-group/DELE'
 citation: dele
