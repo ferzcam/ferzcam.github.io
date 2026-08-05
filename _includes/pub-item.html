@@ -13,8 +13,12 @@ include covers _preprints, _selected_publications and _publications.
   <p class="pub-title">{{ include.post.title }}</p>
   <div class="container-spread">
     <div>
+      {%- comment -%}
+      Badges link to the paper, falling back to the preprint and only then to the
+      venue's own site, so a badge always lands on something readable.
+      {%- endcomment -%}
       {% if include.post.venue %}
-      <a href="{{ include.post.venueurl | default: include.post.paperurl }}" target="_blank" class="button one">{{ include.post.venue }}</a>
+      <a href="{{ include.post.paperurl | default: include.post.arxiv | default: include.post.venueurl }}" target="_blank" class="button one">{{ include.post.venue }}</a>
       {% else %}
       <p class="button one">Preprint</p>
       {% endif %}
