@@ -39,6 +39,18 @@ def generate_latex_entry(data, my_name):
 
     return sort_key, latex_entry
 
+# One website entry can stand for several published versions of the same work
+# (see `also_in:` in the front matter). The CV lists each version separately, so
+# every version becomes its own \cvpub line, inheriting whatever it does not
+# override from the parent entry.
+def generate_latex_entries(data, my_name):
+    versions = data.get('also_in') or []
+    base = {k: v for k, v in data.items() if k != 'also_in'}
+    entries = [generate_latex_entry(dict(base), my_name)]
+    for version in versions:
+        entries.append(generate_latex_entry({**base, **version}, my_name))
+    return entries
+
 def process_subsection(root_dir, subsection_name):
     published_items = []
 
@@ -50,11 +62,10 @@ def process_subsection(root_dir, subsection_name):
                 content = f.read()
                 yaml_content = re.search(r'^---\s*(.*?)\s*---', content, re.DOTALL).group(1)
                 data = yaml.safe_load(yaml_content)
-                sort_key, latex_entry = generate_latex_entry(data, my_name)
 
-                published_items.append((sort_key, latex_entry))
-        except:
-            print(f"Warning: Issues processing {filename}")
+                published_items.extend(generate_latex_entries(data, my_name))
+        except Exception as e:
+            print(f"Warning: could not process {filename}: {type(e).__name__}: {e}")
     published_items.sort(reverse=True, key=lambda x: x[0])
     published_items = [item[1] for item in published_items]
 

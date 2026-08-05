@@ -1,6 +1,6 @@
 ---
-title: "Lattice-Based ALC Ontology Embeddings With Saturation (Extended Version)"
-tldr: 'Extended version of "Lattice-preserving ALC ontology embeddings", adding logical saturation so the model sees inferred axioms and not only asserted ones.'
+title: "Lattice-Based ALC Ontology Embeddings With Saturation"
+tldr: 'Embeds ALC ontologies by preserving the lattice structure of concept descriptions, working on the many real ontologies that contain no individuals; the journal version adds logical saturation so the model sees inferred axioms and not only asserted ones.'
 collection: publications
 permalink: /publication/cate_sat
 authors: 'Fernando Zhapa-Camacho, Robert Hoehndorf'
@@ -14,6 +14,13 @@ paperurl: 'https://doi.org/10.1177/29498732251340186'
 codeurl: 'https://github.com/bio-ontology-research-group/catE'
 citation: 'cate_sat'
 pubicon: 'cate'
+also_in:
+  - venue: 'NeSy 2024'
+    venueurl: 'https://sites.google.com/view/nesy2024'
+    paperurl: 'https://link.springer.com/chapter/10.1007/978-3-031-71167-1_19'
+    title: "Lattice-preserving ALC ontology embeddings"
+    date: 'Sep 2024'
+    citation: 'cate'
 ---
 
 Generating vector representations (embeddings) of OWL ontologies is a

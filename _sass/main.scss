@@ -584,6 +584,34 @@ a.button.eleven:hover{
 }
 .bibtex-close, .abstract-close { font-weight: bold; line-height: 1; }
 
+.bibtex-block + .bibtex-block { border-top: 1px solid #e8e8e8; }
+
+.bibtex-block__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 12px 0;
+}
+
+.bibtex-block__label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #555;
+}
+
+.pub-also {
+    font-size: 13px;
+    color: #666;
+    margin: 0 2px;
+}
+
+a.button.one.secondary {
+    opacity: 0.72;
+
+    &:before, &:after { border-color: #8a8a8a; }
+}
+
 // Abstract modal body + the one-line TL;DR shown under each entry.
 .abstract-body {
     padding: 4px 20px 20px;
@@ -779,6 +807,10 @@ html[data-theme="dark"] {
     .pub-nav__item { color: #c2c2cc; }
     .pub-nav__item.is-active { color: lighten($brand-color, 18%); }
     .pub-nav__count { color: #9a9aa5; }
+    .pub-also { color: #9a9aa5; }
+    .bibtex-block + .bibtex-block { border-top-color: #3a3a44; }
+    .bibtex-block__label { color: #c2c2cc; }
+    a.button.one.secondary:before, a.button.one.secondary:after { border-color: #7c7c88; }
     .theme-missing { color: #ff8a80; }
     .theme-missing-note { color: #a8a8b3; }
 }

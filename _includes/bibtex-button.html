@@ -1,10 +1,45 @@
-{%- if include.citation -%}
-<button class="bibtex-btn" type="button" data-dialog="bib-{{ include.citation }}">BibTeX</button>
-<dialog id="bib-{{ include.citation }}" class="bibtex-dialog">
+{%- comment -%}
+Renders the BibTeX button and its modal for one publication.
+
+Parameters:
+  post -- the collection document to render.
+
+A publication with `also_in:` versions carries one BibTeX entry per version, so
+the modal stacks them, each labelled by venue with its own copy control. The
+handler in _includes/footer.html walks .bibtex-block, so the single-entry and
+multi-entry cases need no different treatment there.
+{%- endcomment -%}
+{%- if include.post.citation -%}
+<button class="bibtex-btn" type="button" data-dialog="bib-{{ include.post.citation }}">BibTeX</button>
+<dialog id="bib-{{ include.post.citation }}" class="bibtex-dialog">
   <div class="bibtex-dialog__bar">
-    <button class="bibtex-copy" type="button">Copy</button>
     <button class="bibtex-close" type="button" aria-label="Close">&times;</button>
   </div>
-  <pre class="bibtex-code">{% include bibtex/{{ include.citation }} %}</pre>
+
+  <div class="bibtex-block">
+    {%- if include.post.also_in %}
+    <div class="bibtex-block__bar">
+      <span class="bibtex-block__label">{{ include.post.venue | default: 'Preprint' }}</span>
+      <button class="bibtex-copy" type="button">Copy</button>
+    </div>
+    {%- else %}
+    <div class="bibtex-block__bar">
+      <button class="bibtex-copy" type="button">Copy</button>
+    </div>
+    {%- endif %}
+    <pre class="bibtex-code">{% include bibtex/{{ include.post.citation }} %}</pre>
+  </div>
+
+  {%- for v in include.post.also_in %}
+  {%- if v.citation %}
+  <div class="bibtex-block">
+    <div class="bibtex-block__bar">
+      <span class="bibtex-block__label">{{ v.venue }}</span>
+      <button class="bibtex-copy" type="button">Copy</button>
+    </div>
+    <pre class="bibtex-code">{% include bibtex/{{ v.citation }} %}</pre>
+  </div>
+  {%- endif %}
+  {%- endfor %}
 </dialog>
 {%- endif -%}

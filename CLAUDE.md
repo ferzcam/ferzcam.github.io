@@ -39,6 +39,8 @@ When a preprint is published, move its file from `_preprints/` to `_selected_pub
 
 `date` is the human-readable form and is what `cv/scripts/publications.py` parses (with `'%b %Y'`, so the abbreviated month is required). `sortdate` exists because `papers.html` concatenates the three collections and Liquid would otherwise sort those display strings alphabetically. Keep the two in step.
 
+When the same work is published twice — a conference paper and its extended journal version — keep **one** file, for the version with the strongest venue, and fold the other into an `also_in:` list on it. Each list item carries the fields that differ (`venue`, `venueurl`, `paperurl`, `title`, `date`, `citation`, and an optional `label` that replaces the default "also in" connective); anything omitted is inherited from the parent. The website then renders one entry with a muted secondary badge, while `cv/scripts/publications.py` expands each version back into its own `\cvpub` line — so the CV still credits both publications. Deleting the folded file must **not** delete its `_includes/bibtex/` entry, which is still referenced through `also_in.citation`.
+
 **Every paper entry (preprint or publication) must include a BibTeX entry.** Add the entry as an extensionless file in `_includes/bibtex/` named to match the paper's slug, and set `citation: '<slug>'` in the front matter. This citation powers the per-entry "BibTeX" button (a collapsible box with a copy-to-clipboard control); keep BibTeX free of `{{`/`{%` since `{% include %}` runs it through Liquid.
 
 Each entry also supports `tldr:` — a single plain-language sentence rendered under the author list, so a reader can grasp the paper without opening anything. Entries without it simply render no TL;DR.

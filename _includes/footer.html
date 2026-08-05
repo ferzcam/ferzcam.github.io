@@ -106,9 +106,12 @@
       var close = dlg.querySelector('.bibtex-close, .abstract-close');
       if (close) close.addEventListener('click', function () { dlg.close(); });
 
-      var copy = dlg.querySelector('.bibtex-copy');
-      var code = dlg.querySelector('.bibtex-code');
-      if (copy && code) {
+      // One copy control per BibTeX entry: a publication with `also_in:`
+      // versions shows several, each copying only its own block.
+      dlg.querySelectorAll('.bibtex-block').forEach(function (block) {
+        var copy = block.querySelector('.bibtex-copy');
+        var code = block.querySelector('.bibtex-code');
+        if (!copy || !code) return;
         copy.addEventListener('click', function () {
           navigator.clipboard.writeText(code.textContent).then(function () {
             var original = copy.textContent;
@@ -116,7 +119,7 @@
             setTimeout(function () { copy.textContent = original; }, 1500);
           });
         });
-      }
+      });
     });
   })();
 </script>
