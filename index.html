@@ -33,30 +33,6 @@ title: Fernando Zhapa-Camacho
 
 <br>
 
-<h2>News</h2>
-
-<div class="scrollable-container">
-
-  {% for post in site.news reversed %}
-
-  <div class="horizontal-container">
-      <p>{{ post.date | date: "%B, %Y" }}</p>
-      {% if post.eventurl %}
-      <a href="{{ post.eventurl }}" target="_blank" class="button three pub-title">{{ post.title }}</a>
-      {% else %}
-      <p class="pub-title">{{ post.title }}</p>
-      {% endif %}
-
-    </div>
-  
-  {% endfor %}
-  
-</div>
-
-
-<br>
-<br>
-
 <h2>Preprints</h2>
 
 
@@ -77,6 +53,29 @@ title: Fernando Zhapa-Camacho
 <br>
 <br>
 {% endfor %}
+
+<h2>News</h2>
+
+<div class="scrollable-container">
+
+  {% for post in site.news reversed %}
+
+  <div class="horizontal-container">
+      <p>{{ post.date | date: "%B, %Y" }}</p>
+      {% if post.eventurl %}
+      <a href="{{ post.eventurl }}" target="_blank" class="button three pub-title">{{ post.title }}</a>
+      {% else %}
+      <p class="pub-title">{{ post.title }}</p>
+      {% endif %}
+
+    </div>
+
+  {% endfor %}
+
+</div>
+
+<br>
+<br>
 
 <h2>Hobbies</h2>
 
