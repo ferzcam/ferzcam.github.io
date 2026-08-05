@@ -4,7 +4,9 @@ tldr: 'Shows how the choice of graph projection, which axioms it captures and wh
 collection: publications
 permalink: /publication/projections
 authors: 'Fernando Zhapa-Camacho, Robert Hoehndorf'
-date: 'March 2023'
+date: 'Mar 2023'
+sortdate: '2023-03'
+theme: embeddings
 venue: 'NeSy 2023'
 venueurl: 'https://sites.google.com/view/nesy2023'
 arxiv: 'https://arxiv.org/abs/2303.16519'

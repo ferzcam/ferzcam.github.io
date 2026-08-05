@@ -4,7 +4,9 @@ tldr: 'Serves the DeepGOPlus protein function predictor over a website, an API a
 collection: publications
 permalink: /publication/deepgoweb
 authors: 'Maxat Kulmanov, Fernando Zhapa-Camacho, Robert Hoehndorf'
-date: 'July 2021'
+date: 'Jul 2021'
+sortdate: '2021-07'
+theme: biomedical
 venue: 'Nucleic Acids Research'
 paperurl: 'https://doi.org/10.1093/nar/gkab373'
 projecturl: 'https://deepgo.cbrc.kaust.edu.sa/deepgo/'

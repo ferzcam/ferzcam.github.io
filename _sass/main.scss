@@ -609,6 +609,18 @@ a.button.eleven:hover{
     color: #333;
 }
 
+.theme-blurb {
+    margin: -4px 0 4px;
+    max-width: 46em;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #555;
+}
+
+.theme-missing {
+    color: #b3261e;
+}
+
 .bibtex-code {
     margin: 0;
     padding: 16px;
@@ -689,6 +701,8 @@ html[data-theme="dark"] {
     .bibtex-code { color: #d8d8e0; }
     .abstract-body { color: $dark-text; }
     .pub-tldr { color: #c2c2cc; }
+    .theme-blurb { color: #a8a8b3; }
+    .theme-missing { color: #ff8a80; }
 }
 
 

@@ -5,6 +5,8 @@ collection: publications
 permalink: /publication/semrec2023
 authors: 'Fernando Zhapa-Camacho, Robert Hoehndorf'
 date: 'Nov 2023'
+sortdate: '2023-11'
+theme: embeddings
 venue: 'SemREC 2023'
 venueurl: 'https://semrec.github.io/'
 paperurl: 'https://ceur-ws.org/Vol-3592/paper9.pdf'

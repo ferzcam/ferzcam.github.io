@@ -4,7 +4,9 @@ tldr: 'Book chapter surveying how neuro-symbolic methods meet the demands of lif
 collection: publications
 permalink: /publication/nesy4life
 authors: 'Robert Hoehndorf, Catia Pesquita, Fernando Zhapa-Camacho'
-date: 'March 2025'
+date: 'Mar 2025'
+sortdate: '2025-03'
+theme: software
 paperurl: https://doi.org/10.3233/FAIA250239
 venue: 'Frontiers in Artificial Intelligence and Applications'
 citation: 'nesy4life'

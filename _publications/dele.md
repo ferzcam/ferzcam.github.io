@@ -5,6 +5,8 @@ collection: publications
 permalink: /publication/dele
 authors: 'Olga Mashkova, Fernando Zhapa-Camacho, Robert Hoehndorf'
 date: 'Jan 2026'
+sortdate: '2026-01'
+theme: embeddings
 venue: 'Neurosymbolic Artificial Intelligence'
 venueurl: 'https://doi.org/10.1177/29498732261420011'
 paperurl: 'https://doi.org/10.1177/29498732261420011'

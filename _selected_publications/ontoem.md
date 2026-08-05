@@ -4,7 +4,9 @@ tldr: 'A systematic survey of ontology embedding: formal definitions, families o
 collection: publications
 permalink: /publication/ontoem
 authors: 'Jiaoyan Chen, Olga Mashkova, Fernando Zhapa-Camacho, Robert Hoehndorf, Yuan He, Ian Horrocks'
-date: 'April 2025'
+date: 'Apr 2025'
+sortdate: '2025-04'
+theme: software
 arxiv: 'https://arxiv.org/abs/2406.10964'
 paperurl: https://doi.org/10.1109/TKDE.2025.3559023
 venue: 'IEEE TKDE'

@@ -30,12 +30,14 @@ Defined in `_config.yml`, each collection is a directory of Markdown files with 
 
 - `_preprints/` — unpublished papers (rendered with a "Preprint" badge).
 - `_selected_publications/` — featured papers; shown on both the home page (`index.html`) and `papers.html`.
-- `_publications/` — additional papers; shown only under "Additional Publications" on `papers.html`.
+- `_publications/` — additional papers. The Selected/Additional split still drives the home page and the CV, but `papers.html` ignores it and groups by research theme instead (see below).
 - `_talks/`, `_upcoming_talks/` — talks, rendered by `talks.html`.
 - `_news/` — home-page news feed (`collection: events`); supports an optional `eventurl` to make the headline a link.
 - `_awards/`, `_outreach/`, `_teaching/`, `_service/` — CV-only data. These are *not* registered in `_config.yml` and no template reads them; they exist solely so the `cv/scripts/` generators have structured input.
 
-When a preprint is published, move its file from `_preprints/` to `_selected_publications/` (or `_publications/`) and add `venue:` and `paperurl:` to the front matter. Publication entries support these front-matter keys: `title`, `authors`, `date` (`'Mon YYYY'`), `venue`, `venueurl`, `paperurl`, `arxiv`, `codeurl`, `pubicon`, `citation`.
+When a preprint is published, move its file from `_preprints/` to `_selected_publications/` (or `_publications/`) and add `venue:` and `paperurl:` to the front matter. Publication entries support these front-matter keys: `title`, `authors`, `date` (`'Mon YYYY'`), `sortdate` (`'YYYY-MM'`), `theme`, `venue`, `venueurl`, `paperurl`, `arxiv`, `codeurl`, `pubicon`, `citation`.
+
+`date` is the human-readable form and is what `cv/scripts/publications.py` parses (with `'%b %Y'`, so the abbreviated month is required). `sortdate` exists because `papers.html` concatenates the three collections and Liquid would otherwise sort those display strings alphabetically. Keep the two in step.
 
 **Every paper entry (preprint or publication) must include a BibTeX entry.** Add the entry as an extensionless file in `_includes/bibtex/` named to match the paper's slug, and set `citation: '<slug>'` in the front matter. This citation powers the per-entry "BibTeX" button (a collapsible box with a copy-to-clipboard control); keep BibTeX free of `{{`/`{%` since `{% include %}` runs it through Liquid.
 
@@ -49,7 +51,9 @@ The author string `Fernando Zhapa-Camacho` is bolded automatically by the templa
 
 `index.html` (home), `papers.html`, and `talks.html` are the top-level pages; navigation is driven by `header_pages` in `_config.yml` (plus the `cv_download` link, injected directly in `_includes/header.html`). Shared markup is in `_includes/` and the single layout in `_layouts/default.html`.
 
-The publication-item markup lives in `_includes/pub-item.html` and is used by `index.html` (Selected Publications + Preprints) and `papers.html` (all three sections), so a layout change to a publication entry only needs making once. It renders the venue as the badge when `venue:` is set and "Preprint" otherwise, which is why the same include covers all three collections.
+The publication-item markup lives in `_includes/pub-item.html` and is used by `index.html` (Selected Publications + Preprints) and `papers.html`, so a layout change to a publication entry only needs making once. It renders the venue as the badge when `venue:` is set and "Preprint" otherwise, which is why the same include covers all three collections.
+
+`papers.html` groups every paper by research theme rather than by collection. The themes are defined once in `_data/themes.yml` — an ordered list of `key`, `title` and optional `blurb` — and each paper names one with `theme: <key>`. **`_data/themes.yml` is the only place a theme may be introduced.** Any paper whose `theme` is missing, or names a key not in that file, is collected into a red "Missing or unknown theme" section at the foot of the page rather than being silently dropped, so a typo is visible on the next build. The home page is unaffected: it still shows the curated Selected Publications, and so does the CV.
 
 ### Styling
 

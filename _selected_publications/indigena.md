@@ -5,6 +5,8 @@ collection: publications
 permalink: /publication/indigena
 authors: 'Fernando Zhapa-Camacho, Robert Hoehndorf'
 date: 'May 2026'
+sortdate: '2026-05'
+theme: biomedical
 arxiv: 'https://arxiv.org/abs/2602.01088'
 paperurl: 'https://doi.org/10.1093/bioinformatics/btag325'
 venue: 'Bioinformatics'

@@ -4,7 +4,9 @@ tldr: 'A Python library packaging ontology embedding methods into reusable primi
 collection: publications
 permalink: /publication/mowl
 authors: 'Fernando Zhapa-Camacho, Maxat Kulmanov, Robert Hoehndorf'
-date: 'January 2023'
+date: 'Jan 2023'
+sortdate: '2023-01'
+theme: software
 venue: 'Bioinformatics, Volume 39, Issue 1'
 paperurl: 'https://doi.org/10.1093/bioinformatics/btac811'
 codeurl: 'https://github.com/bio-ontology-research-group/mowl'

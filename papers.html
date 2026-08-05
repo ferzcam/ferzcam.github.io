@@ -5,30 +5,44 @@ permalink: /publications/
 ---
 <br>
 
-<h2 class="post-title">Preprints</h2>
+{% assign all = site.preprints | concat: site.selected_publications | concat: site.publications %}
+
+{% assign valid = "" | split: "" %}
+{% for t in site.data.themes %}
+{% assign valid = valid | push: t.key %}
+{% endfor %}
+
+{% for t in site.data.themes %}
+{% assign group = all | where: "theme", t.key | sort: "sortdate" | reverse %}
+{% if group.size > 0 %}
+<h2 class="post-title">{{ t.title }}</h2>
+{% if t.blurb %}
+<p class="theme-blurb">{{ t.blurb }}</p>
+{% endif %}
 <br>
-{% for post in site.preprints reversed %}
+{% for post in group %}
 {% include pub-item.html post=post %}
 <br>
 <br>
 {% endfor %}
+{% endif %}
+{% endfor %}
 
-<h2 class="post-title">Selected Publications</h2>
+{% assign unthemed = "" | split: "" %}
+{% for post in all %}
+{% unless valid contains post.theme %}
+{% assign unthemed = unthemed | push: post %}
+{% endunless %}
+{% endfor %}
+
+{% if unthemed.size > 0 %}
+<h2 class="post-title theme-missing">&#9888; Missing or unknown theme</h2>
+<p class="theme-blurb">These entries have a <code>theme:</code> that is not listed in
+  <code>_data/themes.yml</code>, or none at all. Fix the front matter to file them.</p>
 <br>
-
-{% for post in site.selected_publications reversed %}
+{% for post in unthemed %}
 {% include pub-item.html post=post %}
 <br>
 <br>
 {% endfor %}
-
-<h2 class="post-title">Additional Publications</h2>
-
-<br>
-
-{% for post in site.publications reversed %}
-{% include pub-item.html post=post %}
-<br>
-<br>
-{% endfor %}
-
+{% endif %}

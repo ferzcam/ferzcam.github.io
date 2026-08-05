@@ -5,6 +5,8 @@ collection: publications
 permalink: /publication/cate_sat
 authors: 'Fernando Zhapa-Camacho, Robert Hoehndorf'
 date: 'Jun 2025'
+sortdate: '2025-06'
+theme: embeddings
 venue: 'Neurosymbolic Artificial Intelligence'
 venueurl: 'https://doi.org/10.1177/29498732251340186'
 arxiv: 'https://arxiv.org/abs/2305.07163'

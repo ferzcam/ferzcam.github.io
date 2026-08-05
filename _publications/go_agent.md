@@ -5,6 +5,8 @@ collection: publications
 permalink: /publication/go-agent
 authors: 'Fernando Zhapa-Camacho, Olga Mashkova, Robert Hoehndorf, Maxat Kulmanov'
 date: 'Sep 2025'
+sortdate: '2025-09'
+theme: biomedical
 venue: 'PSB 2026'
 venueurl: 'https://psb.stanford.edu/'
 codeurl: 'https://github.com/bio-ontology-research-group/go-agent'

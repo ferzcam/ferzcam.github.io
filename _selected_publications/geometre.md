@@ -7,6 +7,8 @@ authors:  Fernando Zhapa-Camacho, Robert Hoehndorf
 venue: 'ESWC 2026'
 venueurl: https://2026.eswc-conferences.org/program/accepted-papers/
 date: 'Mar 2026'
+sortdate: '2026-03'
+theme: embeddings
 arxiv: 'https://arxiv.org/abs/2505.12369'
 codeurl: 'https://github.com/bio-ontology-research-group/GeometrE'
 pubicon: 'geometre'

@@ -4,7 +4,9 @@ tldr: 'Learns ontology alignments by combining lexical and semantic signals, usi
 collection: publications
 permalink: /publication/alion
 authors: 'Sarah M. Alghamdi, Fernando Zhapa-Camacho, Robert Hoehndorf'
-date: 'October 2022'
+date: 'Oct 2022'
+sortdate: '2022-10'
+theme: embeddings
 venue: 'The 17th International Workshop on Ontology Matching'
 venueurl: 'http://om2022.ontologymatching.org/'
 paperurl: 'https://ceur-ws.org/Vol-3324/oaei22_paper2.pdf'

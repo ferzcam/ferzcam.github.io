@@ -5,6 +5,8 @@ collection: publications
 permalink: /publication/el_analysis
 authors: 'Olga Mashkova, Fernando Zhapa-Camacho, Robert Hoehndorf'
 date: 'Sep 2024'
+sortdate: '2024-09'
+theme: embeddings
 venue: 'NeSy 2024'
 venueurl: 'https://sites.google.com/view/nesy2024'
 paperurl: 'https://link.springer.com/chapter/10.1007/978-3-031-71167-1_18'

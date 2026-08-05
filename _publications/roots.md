@@ -4,7 +4,9 @@ tldr: 'Finds equidistant real roots with a self-organising map that localises ea
 collection: publications
 permalink: /publication/roots
 authors: 'Joseph R. González, Fernando Zhapa-Camacho, Oscar V. Guarnizo, Francisco Ortega-Zamorano'
-date: 'October 2018'
+date: 'Oct 2018'
+sortdate: '2018-10'
+theme: other
 venue: 'ETCM 2018'
 venueurl: 'https://attend.ieee.org/etcm-2018/'
 paperurl: 'https://doi.org/10.1109/ETCM.2018.8580280'

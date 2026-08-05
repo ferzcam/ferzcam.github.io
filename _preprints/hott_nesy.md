@@ -5,6 +5,8 @@ collection: publications
 permalink: /publication/hott_nesy
 authors: 'Fernando Zhapa-Camacho, Robert Hoehndorf'
 date: 'Jun 2026'
+sortdate: '2026-06'
+theme: embeddings
 arxiv: 'https://arxiv.org/abs/2606.17851'
 codeurl: 'https://github.com/bio-ontology-research-group/hott-nesy'
 citation: 'hott_nesy'

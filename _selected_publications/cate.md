@@ -5,6 +5,8 @@ collection: publications
 permalink: /publication/cate
 authors: 'Fernando Zhapa-Camacho, Robert Hoehndorf'
 date: 'Sep 2024'
+sortdate: '2024-09'
+theme: embeddings
 venue: 'NeSy 2024'
 venueurl: 'https://sites.google.com/view/nesy2024'
 arxiv: 'https://arxiv.org/abs/2305.07163'
