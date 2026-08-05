@@ -19,9 +19,13 @@ include covers _preprints, _selected_publications and _publications.
       <p class="button one">Preprint</p>
       {% endif %}
 
+      {%- comment -%}
+      A folded version has no "Paper" button of its own, so its badge is the only
+      link to it -- point at the paper, not the venue's front page.
+      {%- endcomment -%}
       {% for v in include.post.also_in %}
       <span class="pub-also">{{ v.label | default: 'also in' }}</span>
-      <a href="{{ v.venueurl | default: v.paperurl }}" target="_blank" class="button one secondary">{{ v.venue }}</a>
+      <a href="{{ v.paperurl | default: v.arxiv | default: v.venueurl }}" target="_blank" class="button one secondary">{{ v.venue }}</a>
       {% endfor %}
 
       <p><i class="pub-authors">{{ include.post.authors | replace: "Fernando Zhapa-Camacho", "<strong>Fernando Zhapa-Camacho</strong>" | markdownify }}</i></p>
