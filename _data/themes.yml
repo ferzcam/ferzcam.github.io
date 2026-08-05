@@ -1,10 +1,8 @@
 - key: embeddings
   title: Neuro-symbolic methods
-  open: true
 
 - key: biomedical
   title: Biomedical applications
-  open: true
 
 - key: software
   title: Software, surveys and overviews
