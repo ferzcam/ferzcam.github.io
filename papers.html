@@ -3,7 +3,6 @@ layout: page
 title: Publications
 permalink: /publications/
 ---
-<br>
 
 {% assign all = site.preprints | concat: site.selected_publications | concat: site.publications %}
 
@@ -12,22 +11,37 @@ permalink: /publications/
 {% assign valid = valid | push: t.key %}
 {% endfor %}
 
-{% for t in site.data.themes %}
-{% assign group = all | where: "theme", t.key | sort: "sortdate" | reverse %}
-{% if group.size > 0 %}
-<details class="theme-section"{% if t.open %} open{% endif %}>
-  <summary class="theme-summary">
-    <span class="theme-title">{{ t.title }}</span>
-    <span class="theme-count">{{ group.size }}</span>
-  </summary>
-  {% for post in group %}
-  {% include pub-item.html post=post %}
-  <br>
-  <br>
-  {% endfor %}
-</details>
-{% endif %}
-{% endfor %}
+<div class="pub-layout">
+  <nav class="pub-nav" aria-label="Filter publications by theme">
+    <button type="button" class="pub-nav__item is-active" data-filter="all">
+      All <span class="pub-nav__count">{{ all.size }}</span>
+    </button>
+    {% for t in site.data.themes %}
+    {% assign group = all | where: "theme", t.key %}
+    {% if group.size > 0 %}
+    <button type="button" class="pub-nav__item" data-filter="{{ t.key }}">
+      {{ t.title }} <span class="pub-nav__count">{{ group.size }}</span>
+    </button>
+    {% endif %}
+    {% endfor %}
+  </nav>
+
+  <div class="pub-panels">
+    {% for t in site.data.themes %}
+    {% assign group = all | where: "theme", t.key | sort: "sortdate" | reverse %}
+    {% if group.size > 0 %}
+    <section class="pub-group" data-theme="{{ t.key }}">
+      <h2 class="theme-title">{{ t.title }}</h2>
+      {% for post in group %}
+      {% include pub-item.html post=post %}
+      <br>
+      <br>
+      {% endfor %}
+    </section>
+    {% endif %}
+    {% endfor %}
+  </div>
+</div>
 
 {% assign unthemed = "" | split: "" %}
 {% for post in all %}
@@ -37,7 +51,7 @@ permalink: /publications/
 {% endfor %}
 
 {% if unthemed.size > 0 %}
-<h2 class="post-title theme-missing">&#9888; Missing or unknown theme</h2>
+<h2 class="theme-title theme-missing">&#9888; Missing or unknown theme</h2>
 <p class="theme-missing-note">These entries have a <code>theme:</code> that is not listed in
   <code>_data/themes.yml</code>, or none at all. Fix the front matter to file them.</p>
 <br>

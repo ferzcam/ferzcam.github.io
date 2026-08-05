@@ -56,6 +56,42 @@
 </script>
 
 <script>
+  // Publications theme filter. The page renders every group visible, so with
+  // JavaScript off the full list still reads normally; this only narrows it.
+  (function () {
+    var nav = document.querySelector('.pub-nav');
+    if (!nav) return;
+
+    var buttons = nav.querySelectorAll('.pub-nav__item');
+    var groups = document.querySelectorAll('.pub-group');
+
+    function apply(key) {
+      buttons.forEach(function (b) {
+        b.classList.toggle('is-active', b.getAttribute('data-filter') === key);
+      });
+      groups.forEach(function (g) {
+        g.hidden = key !== 'all' && g.getAttribute('data-theme') !== key;
+      });
+    }
+
+    function known(key) {
+      return key === 'all' || !!nav.querySelector('[data-filter="' + key + '"]');
+    }
+
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var key = b.getAttribute('data-filter');
+        apply(key);
+        history.replaceState(null, '', key === 'all' ? location.pathname : '#' + key);
+      });
+    });
+
+    var initial = location.hash.slice(1);
+    if (initial && known(initial)) apply(initial);
+  })();
+</script>
+
+<script>
   // BibTeX and Abstract dialogs: open on button click, close on the × button,
   // on Escape (native <dialog> behaviour) or on a click on the backdrop. The
   // copy control only exists on BibTeX dialogs.
