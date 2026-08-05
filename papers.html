@@ -15,16 +15,17 @@ permalink: /publications/
 {% for t in site.data.themes %}
 {% assign group = all | where: "theme", t.key | sort: "sortdate" | reverse %}
 {% if group.size > 0 %}
-<h2 class="post-title">{{ t.title }}</h2>
-{% if t.blurb %}
-<p class="theme-blurb">{{ t.blurb }}</p>
-{% endif %}
-<br>
-{% for post in group %}
-{% include pub-item.html post=post %}
-<br>
-<br>
-{% endfor %}
+<details class="theme-section"{% if t.open %} open{% endif %}>
+  <summary class="theme-summary">
+    <span class="theme-title">{{ t.title }}</span>
+    <span class="theme-count">{{ group.size }}</span>
+  </summary>
+  {% for post in group %}
+  {% include pub-item.html post=post %}
+  <br>
+  <br>
+  {% endfor %}
+</details>
 {% endif %}
 {% endfor %}
 
@@ -37,7 +38,7 @@ permalink: /publications/
 
 {% if unthemed.size > 0 %}
 <h2 class="post-title theme-missing">&#9888; Missing or unknown theme</h2>
-<p class="theme-blurb">These entries have a <code>theme:</code> that is not listed in
+<p class="theme-missing-note">These entries have a <code>theme:</code> that is not listed in
   <code>_data/themes.yml</code>, or none at all. Fix the front matter to file them.</p>
 <br>
 {% for post in unthemed %}

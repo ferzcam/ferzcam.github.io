@@ -1,17 +1,13 @@
 - key: embeddings
-  title: Ontology embeddings and their semantics
-  blurb: Methods that turn ontologies and description-logic theories into vector
-    representations while preserving what the logic actually says, and analyses of
-    what those representations do and do not capture.
+  title: Neuro-symbolic methods
+  open: true
 
 - key: biomedical
   title: Biomedical applications
-  blurb: Using ontology-based representations to predict disease-gene associations,
-    protein function, and the pathogenicity of genomic variants.
+  open: true
 
 - key: software
   title: Software, surveys and overviews
-  blurb: Tools and reviews that make these methods usable and comparable by others.
 
 - key: other
   title: Other

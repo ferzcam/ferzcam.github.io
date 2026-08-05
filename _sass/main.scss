@@ -609,16 +609,50 @@ a.button.eleven:hover{
     color: #333;
 }
 
-.theme-blurb {
-    margin: -4px 0 4px;
-    max-width: 46em;
-    font-size: 16px;
-    line-height: 1.5;
-    color: #555;
+.theme-section {
+    margin-bottom: 22px;
+}
+
+.theme-summary {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 8px 0;
+    margin-bottom: 14px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker { display: none; }
+
+    &::before {
+        content: '\25B8';
+        font-size: 15px;
+        color: #888;
+    }
+}
+
+details[open] > .theme-summary::before { content: '\25BE'; }
+
+.theme-title {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.theme-count {
+    font-size: 14px;
+    color: #777;
 }
 
 .theme-missing {
     color: #b3261e;
+}
+
+.theme-missing-note {
+    max-width: 46em;
+    font-size: 15px;
+    color: #555;
 }
 
 .bibtex-code {
@@ -701,8 +735,10 @@ html[data-theme="dark"] {
     .bibtex-code { color: #d8d8e0; }
     .abstract-body { color: $dark-text; }
     .pub-tldr { color: #c2c2cc; }
-    .theme-blurb { color: #a8a8b3; }
+    .theme-summary { border-bottom-color: rgba(255, 255, 255, 0.14); }
+    .theme-count { color: #9a9aa5; }
     .theme-missing { color: #ff8a80; }
+    .theme-missing-note { color: #a8a8b3; }
 }
 
 
