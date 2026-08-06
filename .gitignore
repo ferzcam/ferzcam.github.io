@@ -11,3 +11,8 @@ vendor/
 *.log
 *_py.tex
 *.aux
+
+# Local-only assets. Anything committed under assets/ is served publicly, so the
+# high-resolution source photo behind assets/images/og-card.jpg stays untracked.
+assets/cv_n.pdf
+assets/images/output.jpg
