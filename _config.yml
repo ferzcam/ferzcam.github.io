@@ -43,7 +43,6 @@ plugins:
 
 header_pages:
   - papers.html
-  - talks.html
 
 # Direct download links (these will be handled in custom header code)
 cv_download: "/assets/cv.pdf"
@@ -67,10 +66,6 @@ collections:
   selected_publications:
     sort_by: date
   publications:
-    sort_by: date
-  talks:
-    sort_by: date
-  upcoming_talks:
     sort_by: date
   news:
     sort_by: date
