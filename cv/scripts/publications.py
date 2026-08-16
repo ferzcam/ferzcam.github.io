@@ -66,6 +66,9 @@ def process_subsection(root_dir, subsection_name):
                 published_items.extend(generate_latex_entries(data, my_name))
         except Exception as e:
             print(f"Warning: could not process {filename}: {type(e).__name__}: {e}")
+    if not published_items:
+        return ""
+
     published_items.sort(reverse=True, key=lambda x: x[0])
     published_items = [item[1] for item in published_items]
 

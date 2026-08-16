@@ -4,12 +4,15 @@ tldr: 'A type-theoretic account of neurosymbolic inference that explains reasoni
 collection: publications
 permalink: /publication/hott_nesy
 authors: 'Fernando Zhapa-Camacho, Robert Hoehndorf'
-date: 'Jun 2026'
-sortdate: '2026-06'
+date: 'Sep 2026'
+sortdate: '2026-09'
 theme: embeddings
+venue: 'NeSy 2026'
+venueurl: 'https://2026.nesyconf.org/'
 arxiv: 'https://arxiv.org/abs/2606.17851'
 codeurl: 'https://github.com/bio-ontology-research-group/hott-nesy'
 citation: 'hott_nesy'
+pubicon: 'hott-nesy'
 ---
 
 A wide range of neurosymbolic (NeSy) systems compute one functional: a
