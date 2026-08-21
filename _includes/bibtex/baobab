@@ -1,0 +1,8 @@
+@misc{mashkova2026baobab,
+      title={Neuro-symbolic learning over OWL 2 DL via consequence-based compilation to differentiable circuits},
+      author={Olga Mashkova and Asaad Mohammedsaleh and Fernando Zhapa-Camacho and Robert Hoehndorf},
+      year={2026},
+      eprint={2608.17741},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI}
+}
